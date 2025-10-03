@@ -1,0 +1,102 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(135deg, #dbeafe, #93c5fd); /* azul claro */
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.mis15 {
+  color: white; /* Letras blancas por dentro */
+  font-weight: 900;
+  font-size: 4rem;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  user-select: none;
+  -webkit-text-stroke: 2px #1e3a8a; /* Bordecito azul marino */
+  text-shadow:
+     2px 2px 6px rgba(0,0,0,0.2),
+     0 0 8px #60a5fa,
+     0 0 16px #3b82f6;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* animación glow */
+@keyframes glow {
+  from { text-shadow:
+     2px 2px 6px rgba(0,0,0,0.2),
+     0 0 8px #60a5fa,
+     0 0 16px #3b82f6; }
+  to { text-shadow:
+     2px 2px 8px rgba(0,0,0,0.3),
+     0 0 12px #60a5fa,
+     0 0 24px #2563eb; }
+}
+
+.container {
+  width: 90vw;
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.25);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.container h2 {
+  color: #1e3a8a;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Botón */
+button {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.5);
+}
+
+button.enviado {
+  background: #93c5fd;
+  color: #1e3a8a;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Media queries */
+@media (min-width: 600px) {
+  .mis15 { font-size: 5rem; }
+  .container { max-width: 480px; }
+}
+@media (min-width: 900px) {
+  body { padding: 40px; }
+  .mis15 { font-size: 6rem; }
+  .container { max-width: 520px; padding: 35px; }
+}
